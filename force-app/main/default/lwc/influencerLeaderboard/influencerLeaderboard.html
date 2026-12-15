@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Top Influencers Leaderboard & Score Analytics" icon-name="standard:reward">
+        <div class="slds-p-around_medium">
+            <template if:true={error}>
+                <div class="slds-text-color_error slds-m-bottom_small">
+                    Error loading leaderboard data: {error}
+                </div>
+            </template>
+
+            <div class="slds-grid slds-wrap slds-gutters">
+                <div class="slds-col slds-size_1-of-1 slds-large-size_6-of-12 slds-m-bottom_medium">
+                    <h3 class="slds-text-heading_small slds-m-bottom_x-small">Top Ranked Influencers</h3>
+                    <lightning-datatable
+                        key-field="Id"
+                        data={leaderboardData}
+                        columns={columns}
+                        hide-checkbox-column="true">
+                    </lightning-datatable>
+                </div>
+
+                <div class="slds-col slds-size_1-of-1 slds-large-size_6-of-12">
+                    <h3 class="slds-text-heading_small slds-m-bottom_x-small">Score Comparison</h3>
+                    <div class="chart-container" lwc:dom="manual"></div>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

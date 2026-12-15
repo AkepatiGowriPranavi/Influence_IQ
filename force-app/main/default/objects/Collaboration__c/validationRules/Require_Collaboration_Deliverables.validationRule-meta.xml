@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Collaboration_Deliverables</fullName>
+    <active>true</active>
+    <description>Ensures that Deliverables are specified before saving a Collaboration record</description>
+    <errorConditionFormula>ISBLANK(Deliverables__c)</errorConditionFormula>
+    <errorDisplayField>Deliverables__c</errorDisplayField>
+    <errorMessage>Deliverables must be entered before saving a Collaboration</errorMessage>
+</ValidationRule>

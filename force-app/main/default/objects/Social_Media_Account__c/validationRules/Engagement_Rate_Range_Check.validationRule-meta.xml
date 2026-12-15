@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engagement_Rate_Range_Check</fullName>
+    <active>true</active>
+    <description>Validates that the Engagement Rate entered for an Influencer&apos;s social media account is realistic percentage(0-5%)</description>
+    <errorConditionFormula>OR(Engagement_Rate__c &lt;0,Engagement_Rate__c &gt;0.05)</errorConditionFormula>
+    <errorDisplayField>Engagement_Rate__c</errorDisplayField>
+    <errorMessage>Engagement Rate must be between 0% and 5%</errorMessage>
+</ValidationRule>

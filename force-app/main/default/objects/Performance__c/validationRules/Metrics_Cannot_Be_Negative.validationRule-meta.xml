@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Metrics_Cannot_Be_Negative</fullName>
+    <active>true</active>
+    <description>Prevents views, likes, comments, shares, clicks and conversions from having negative values.</description>
+    <errorConditionFormula>OR(
+    Views__c &lt; 0,
+    Likes__c &lt; 0,
+    Comments__c &lt; 0,
+    Shares__c &lt; 0,
+    Clicks__c &lt; 0,
+    Conversions__c &lt; 0
+)</errorConditionFormula>
+    <errorMessage>Views, Likes, Comments, Shares, Clicks and Conversions cannot be negative.</errorMessage>
+</ValidationRule>

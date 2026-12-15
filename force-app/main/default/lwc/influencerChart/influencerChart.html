@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Top Influencers Leaderboard" icon-name="standard:chart">
+        <div class="slds-p-around_medium">
+            <div class="slds-m-bottom_medium">
+                <canvas class="scoreChart" height="120" lwc:dom="manual"></canvas>
+            </div>
+            <lightning-datatable
+                key-field="Id"
+                data={influencers}
+                columns={columns}
+                hide-checkbox-column>
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

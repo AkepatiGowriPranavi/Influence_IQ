@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Recommended Influencers" icon-name="standard:people">
+        <div class="slds-p-around_medium">
+            <lightning-datatable
+                key-field="Id"
+                data={recommendations}
+                columns={columns}
+                hide-checkbox-column="true">
+            </lightning-datatable>
+
+            <template if:true={error}>
+                <p class="slds-text-color_error slds-m-top_small">{error}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>
